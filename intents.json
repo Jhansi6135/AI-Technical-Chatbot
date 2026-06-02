@@ -1,0 +1,60 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+            "responses": ["Hello!", "Hi there!", "Welcome! How can I help you?"]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": ["bye", "goodbye", "see you", "see you later"],
+            "responses": ["Goodbye!", "See you later!", "Have a nice day!"]
+        },
+        {
+            "tag": "python",
+            "patterns": [
+                "what is python",
+                "tell me about python",
+                "python language",
+                "define python"
+            ],
+            "responses": [
+                "Python is a high-level, interpreted programming language."
+            ]
+        },
+        {
+            "tag": "ai",
+            "patterns": [
+                "what is ai",
+                "artificial intelligence",
+                "define ai",
+                "explain ai"
+            ],
+            "responses": [
+                "Artificial Intelligence enables machines to perform tasks that normally require human intelligence."
+            ]
+        },
+        {
+            "tag": "machinelearning",
+            "patterns": [
+                "what is machine learning",
+                "ml",
+                "define machine learning"
+            ],
+            "responses": [
+                "Machine Learning is a subset of AI that allows systems to learn from data."
+            ]
+        },
+        {
+            "tag": "college",
+            "patterns": [
+                "what is engineering",
+                "what is cse",
+                "computer science"
+            ],
+            "responses": [
+                "Computer Science Engineering deals with programming, software development, AI, and computer systems."
+            ]
+        }
+    ]
+}
